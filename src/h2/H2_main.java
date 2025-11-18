@@ -8,7 +8,7 @@ public class H2_main {
         int n = 48995;
         int digits = 0;
         
-     // Ausgabe der Zahl
+        // Ausgabe der Zahl
         System.out.println("Zahl: " + n );
         
 		// Deklaration und Initialisierung des Arrays
